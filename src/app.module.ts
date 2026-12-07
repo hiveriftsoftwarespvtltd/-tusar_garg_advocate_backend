@@ -28,6 +28,7 @@ import { CloudinaryModule } from './cloudinary/cloudinary.module';
 import { PodcastsModule } from './podcasts/podcasts.module';
 import { SettingsModule } from './settings/settings.module';
 import { ChatModule } from './chat/chat.module';
+import { FaqsModule } from './faqs/faqs.module';
 
 @Module({
   imports: [
@@ -61,6 +62,7 @@ import { ChatModule } from './chat/chat.module';
     PodcastsModule,
     SettingsModule,
     ChatModule,
+    FaqsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
